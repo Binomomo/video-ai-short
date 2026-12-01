@@ -45,5 +45,40 @@
     ],
     "cliffhanger": "Pintu bernomor nama Reno terbuka lebar menandakan lingkaran takdir maut yang tak berujung.",
     "pilihan": []
+  },
+  "Pesan Terakhir di Pukul 03.17": {
+    "narator": "Alya",
+    "tokoh": [
+      {
+        "nama": "Alya",
+        "gender": "wanita",
+        "usia": "dewasa",
+        "rambut": "kuncir",
+        "kulit": "sawo",
+        "baju": "biru",
+        "kacamata": false,
+        "warna_rambut": "hitam",
+        "aksesori": "jam_tangan"
+      },
+      {
+        "nama": "Ibu",
+        "gender": "wanita",
+        "usia": "tua",
+        "rambut": "hijab",
+        "kulit": "sawo",
+        "baju": "hijau",
+        "kacamata": false,
+        "warna_rambut": "hitam",
+        "aksesori": ""
+      }
+    ],
+    "ringkasan": [
+      "Part 1: Alya menerima pesan pesanan toko online misterius pada pukul 03.17. Pesanan pertama adalah sisir kayu milik ibunya yang kemudian hilang. Malam berikutnya akun itu memesan kunci kamarnya yang juga lenyap esok hari. Saat memeriksa CCTV, pintu kamar Alya terlihat terbuka sendiri dan ada pesan baru memperingatkannya agar tidak melihat ke bawah tempat tidur."
+    ],
+    "cliffhanger": "Alya menerima pesan misterius tepat saat ia tersadar kunci kamarnya hilang: 'Jangan lihat bawah tempat tidur'.",
+    "pilihan": [
+      "intip bawah tempat tidur",
+      "kabur keluar dari kamar"
+    ]
   }
 }
